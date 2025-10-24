@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GODS TEAM PANEL</title>
+    
+    <style>
+        /* BLACK BACKGROUND ke liye changes */
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+            background-color: #000000; /* Pura background BLACK */
+            color: #ffffff; /* Default text WHITE kar diya */
+        }
+        h1 {
+            color: #ffffff; /* Heading WHITE */
+            margin-bottom: 30px;
+        }
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #1a1a1a; /* Container ko thoda dark grey rakha (taaki background se alag dikhe) */
+            border: 1px solid #333;
+            border-radius: 12px; 
+            box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1); /* White shadow for dark background */
+        }
+        .qr-code img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            margin-bottom: 25px;
+            display: block; 
+            margin-left: auto;
+            margin-right: auto;
+            border: 2px solid #555; /* QR code image ke around halka border */
+        }
+        .button {
+            display: block;
+            width: 90%; 
+            margin: 15px auto; 
+            padding: 12px;
+            color: #000000; /* Button text BLACK */
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none; 
+            transition: background-color 0.3s ease; 
+        }
+        
+        /* SCREENSHOT SHARE Button */
+        #screenshot-share-button {
+            background-color: #00ff88; /* Bright Green for visibility on black */
+        }
+        #screenshot-share-button:hover {
+            background-color: #00cc66;
+        }
+
+        /* REFUND A REQUEST Button */
+        #refund-request-button {
+            background-color: #ff0077; /* Bright Pink/Magenta for visibility on black */
+            color: #ffffff; /* Refund button text WHITE */
+        }
+        #refund-request-button:hover {
+            background-color: #cc005f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>GODS TEAM PANEL</h1>
+
+        <div class="qr-code">
+            <a href='https://postimages.org/' target='_blank'>
+                <img src='https://i.postimg.cc/K8g4gWBr/Whats-App-Image-2025-10-24-at-23-38-50-9498d570.jpg' 
+                     alt='QR Code'/>
+            </a>
+        </div>
+
+        <a href="https://wa.me/917878622242" 
+           target="_blank" 
+           class="button" 
+           id="screenshot-share-button">
+            SCREENSHOT SHARE
+        </a>
+        
+        <a href="https://karanbannaa108.github.io/GODS-TEAM-PANEL-GTP/" 
+           target="_blank" 
+           class="button" 
+           id="refund-request-button">
+            REFUND A REQUEST
+        </a>
+
+    </div>
+    
+</body>
+</html>
